@@ -1,0 +1,40 @@
+.page {
+  min-height:100vh;
+  background:linear-gradient(135deg,var(--dark),#1a1510);
+  display:flex; align-items:center; justify-content:center;
+  padding:1.5rem;
+}
+.card {
+  background:#fff; border-radius:20px;
+  padding:2.5rem; width:100%; max-width:420px;
+  box-shadow:0 20px 60px rgba(0,0,0,0.3);
+  text-align:center;
+}
+.logo {
+  font-family:'Playfair Display',serif;
+  font-size:1.7rem; color:var(--gold);
+  letter-spacing:2px; display:block; margin-bottom:1.5rem;
+}
+.logo em { font-style:italic; color:var(--dark); }
+.card h2 { font-family:'Playfair Display',serif; font-size:1.5rem; margin-bottom:0.4rem; }
+.card p  { color:var(--text2); font-size:0.9rem; margin-bottom:1.75rem; }
+
+.group { margin-bottom:1rem; text-align:left; }
+.group label { display:block; font-size:0.83rem; color:var(--text2); margin-bottom:0.45rem; font-weight:500; }
+.group input {
+  width:100%;
+  border:1px solid rgba(0,0,0,0.12); border-radius:8px;
+  padding:0.72rem 1rem; font-size:0.9rem;
+  transition:border-color 0.2s; background:var(--cream);
+}
+.group input:focus { outline:none; border-color:var(--gold); background:#fff; }
+.submitBtn {
+  width:100%; background:var(--gold); color:var(--dark);
+  border:none; padding:1rem; border-radius:8px;
+  font-weight:700; font-size:1rem; margin-top:0.5rem;
+  transition:all 0.2s;
+}
+.submitBtn:hover:not(:disabled) { background:var(--gold-light); transform:translateY(-1px); }
+.submitBtn:disabled { opacity:0.65; cursor:not-allowed; }
+.back { display:block; margin-top:1.5rem; color:var(--text2); font-size:0.85rem; transition:color 0.2s; }
+.back:hover { color:var(--gold-dark); }

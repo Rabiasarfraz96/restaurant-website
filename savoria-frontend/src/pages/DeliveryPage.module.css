@@ -1,0 +1,57 @@
+.hero {
+  background: linear-gradient(135deg, var(--dark), #1a1510);
+  padding: 7rem 0 4rem;
+  color: #fff;
+  text-align: center;
+}
+.heroTitle { font-size: clamp(2rem,4vw,3.2rem); margin-bottom:1rem; color:#fff; }
+.heroDesc  { color:rgba(255,255,255,0.65); font-size:1.05rem; margin-bottom:2rem; }
+.trackBox {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(201,168,76,0.2);
+  border-radius:12px;
+  max-width:500px; margin:0 auto;
+  padding:1.25rem 1.5rem;
+  display:flex; gap:0.75rem;
+}
+.trackInput {
+  flex:1; background:transparent; border:none;
+  color:#fff; font-size:0.95rem;
+}
+.trackInput::placeholder { color:rgba(255,255,255,0.35); }
+.trackBtn {
+  background:var(--gold); color:var(--dark);
+  border:none; padding:0.65rem 1.5rem;
+  border-radius:8px; font-weight:600;
+}
+.feats {
+  display:grid; grid-template-columns:repeat(4,1fr);
+  gap:1.5rem; margin-top:3rem;
+}
+.feat {
+  text-align:center;
+}
+.feat span  { font-size:2.2rem; display:block; margin-bottom:0.5rem; }
+.feat strong { display:block; color:#fff; margin-bottom:0.25rem; font-size:0.92rem; }
+.feat small  { color:rgba(255,255,255,0.45); font-size:0.8rem; }
+
+.grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(270px,1fr)); gap:1.5rem; }
+
+.cartSummary {
+  margin-top:2.5rem;
+  background:var(--dark);
+  border-radius:16px;
+  padding:1.5rem 2rem;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:1.5rem;
+}
+.cartInfo { color:#fff; }
+.cartInfo span { display:block; font-size:0.85rem; color:rgba(255,255,255,0.6); }
+.cartTotal { font-size:1.4rem; font-weight:700; color:var(--gold); font-family:'Playfair Display',serif; }
+
+@media (max-width:768px) {
+  .feats { grid-template-columns:repeat(2,1fr); }
+  .cartSummary { flex-direction:column; text-align:center; }
+}

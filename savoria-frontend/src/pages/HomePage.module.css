@@ -1,0 +1,108 @@
+.hero {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0F0E0C 0%, #1a1612 50%, #0F0E0C 100%);
+  display: flex; align-items: center;
+  position: relative; overflow: hidden;
+}
+.heroBg {
+  position: absolute; inset: 0; opacity: 0.04;
+  background-image:
+    repeating-linear-gradient(0deg, transparent, transparent 40px, rgba(201,168,76,0.4) 40px, rgba(201,168,76,0.4) 41px),
+    repeating-linear-gradient(90deg, transparent, transparent 40px, rgba(201,168,76,0.4) 40px, rgba(201,168,76,0.4) 41px);
+}
+.heroContent {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+  padding-top: 5rem; padding-bottom: 4rem;
+}
+.heroLeft {}
+.heroTitle {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  color: #fff; line-height: 1.15;
+  margin-bottom: 1.5rem;
+}
+.heroTitle em { color: var(--gold); font-style: italic; }
+.heroDesc { color: rgba(255,255,255,0.6); font-size: 1.05rem; line-height: 1.7; margin-bottom: 2.5rem; font-weight: 300; }
+.heroBtns { display: flex; gap: 1rem; flex-wrap: wrap; }
+.stats { display: flex; gap: 2.5rem; margin-top: 3rem; }
+.stat { text-align: center; }
+.statNum { font-family: 'Playfair Display', serif; font-size: 2rem; color: var(--gold); display: block; }
+.statLabel { font-size: 0.78rem; color: rgba(255,255,255,0.45); text-transform: uppercase; letter-spacing: 1px; }
+
+.heroCard {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(201,168,76,0.2);
+  border-radius: 20px; padding: 2rem;
+  backdrop-filter: blur(10px);
+}
+.heroCardImg {
+  width: 100%; aspect-ratio: 4/3;
+  background: linear-gradient(135deg,#2a2218,#1a1510);
+  border-radius: 12px; margin-bottom: 1.5rem;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 5rem;
+}
+.heroCardInfo { display: flex; justify-content: space-between; align-items: start; margin-bottom: 0.75rem; }
+.heroCardName { font-family: 'Playfair Display', serif; font-size: 1.3rem; color: #fff; }
+.heroCardPrice { color: var(--gold); font-weight: 700; font-size: 1.1rem; }
+.heroCardTags { display: flex; gap: 0.5rem; }
+.heroCardTags span {
+  background: rgba(201,168,76,0.1); color: var(--gold-light);
+  padding: 0.25rem 0.75rem; border-radius: 50px; font-size: 0.75rem;
+}
+.heroCardRating { margin-top: 1rem; color: rgba(255,255,255,0.55); font-size: 0.85rem; }
+
+.featuresGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.5rem;
+}
+.featureCard {
+  background: var(--cream); border-radius: var(--radius);
+  padding: 2rem; border: 1px solid rgba(0,0,0,0.06);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+.featureCard:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+.featureIcon {
+  width: 52px; height: 52px;
+  background: rgba(201,168,76,0.1); border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.5rem; margin-bottom: 1.25rem;
+}
+.featureTitle { font-weight: 600; margin-bottom: 0.5rem; font-size: 1rem; }
+.featureDesc { color: var(--text2); font-size: 0.88rem; line-height: 1.6; }
+
+.menuGrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.5rem; }
+
+.testGrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+.testCard {
+  background: var(--cream); border-radius: var(--radius);
+  padding: 2rem; border: 1px solid rgba(0,0,0,0.06);
+}
+.testStars { color: var(--gold); font-size: 1.1rem; letter-spacing: 2px; margin-bottom: 1rem; }
+.testText {
+  font-family: 'Playfair Display', serif; font-style: italic;
+  line-height: 1.7; margin-bottom: 1.5rem; font-size: 1.02rem;
+}
+.testAuthor { display: flex; align-items: center; gap: 0.75rem; }
+.testAvatar {
+  width: 40px; height: 40px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+  display: flex; align-items: center; justify-content: center;
+  color: #fff; font-weight: 700; font-size: 0.85rem; flex-shrink: 0;
+}
+.testName { font-weight: 600; font-size: 0.9rem; }
+.testLoc { font-size: 0.8rem; color: var(--text2); }
+
+.ctaBanner {
+  background: var(--dark);
+  padding: 5rem 0;
+}
+
+@media (max-width: 900px) {
+  .heroContent { grid-template-columns: 1fr; }
+  .heroRight { display: none; }
+  .stats { gap: 1.5rem; }
+}
